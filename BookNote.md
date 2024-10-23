@@ -8,8 +8,8 @@
 
 #### GitHub
 
-- FrontEnd :  [BookNote Front](https://github.com/ghals5737/BookNote-Front/tree/main/booknote)
-- BackEnd :  [BookNote BackEnd](https://github.com/ghals5737/BookNote-Server/tree/main/booknote)
+- FrontEnd :  [BookNote Front](https://github.com/ghals5737/BookNote-Front)
+- BackEnd :  [BookNote BackEnd](https://github.com/ghals5737/BookNote-Server)
 - Activity-Log :  [BookNote Activity Log](https://github.com/ghals5737/BookNote-LogServer)
 
 #### 화면 구성
